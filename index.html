@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Nathan's Art Vision</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- External Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="https://www.youtube.com/iframe_api" defer></script>
+  
+  <!-- App Scripts -->
+  <script src="js/db.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/three-hero.js" defer></script>
+  
+  <style>
+    /* Inline minimal CSS for loader to appear instantly */
+    body { margin: 0; background: #050505; color: #f0f0f0; }
+  </style>
+</head>
+<body>
+  <!-- Global Loading Screen (Rule 2) -->
+  <div id="loader">
+    <div class="loader-monogram">N</div>
+    <div class="loader-name">Nathan Omozuanfo</div>
+    <div class="loader-bar-wrap">
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Nathan's Art Vision</a>
+      
+      <!-- Desktop Links -->
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="donate.html" class="nav-link">Donate</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      
+      <!-- Music Toggle (Rule 5) -->
+      <button id="music-btn" class="btn btn-secondary btn-sm" onclick="toggleMute()" style="border-radius: 50%; width: 40px; height: 40px; padding: 0;">🔊</button>
+      
+      <!-- Mobile Hamburger -->
+      <button id="nav-hamburger" class="btn btn-secondary btn-sm" style="display: none;">☰</button>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div id="nav-drawer">
+    <button id="nav-drawer-close">✕</button>
+    <a href="index.html" class="drawer-link">Home</a>
+    <a href="gallery.html" class="drawer-link">Gallery</a>
+    <a href="donate.html" class="drawer-link">Donate</a>
+    <a href="contact.html" class="drawer-link">Contact</a>
+  </div>
+
+  <!-- Swipe indicator dots -->
+  <div id="swipe-dots" class="swipe-dots"></div>
+
+  <!-- Main Content -->
+  <main class="page-content">
+    
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div id="hero-canvas" class="hero-canvas"></div>
+      
+      <div class="container hero-grid">
+        <div class="hero-text-col parallax-layer-1">
+          <div class="hero-eyebrow reveal">10-Year-Old Digital Artist</div>
+          <h1 class="hero-title reveal" style="transition-delay: 100ms;">
+            Help <span class="rgb-word">Nathan</span> Reach His Goal
+          </h1>
+          <p class="hero-sub reveal" style="transition-delay: 200ms;">
+            Nigerian digital artist with extraordinary talent and a simple need: the right tools. Support Nathan's journey to get an iPad Pro.
+          </p>
+          <div class="hero-cta reveal" style="transition-delay: 300ms;">
+            <a href="donate.html" class="btn btn-primary">Support Now</a>
+            <a href="gallery.html" class="btn btn-secondary">View Gallery</a>
+          </div>
+        </div>
+        
+        <div class="hero-portrait-col parallax-layer-3">
+          <div class="hero-portrait-wrap portrait-float">
+            <img src="https://media.base44.com/images/public/user_69ef5ddf4f8e9de46c6d5865/07333f104_Nathansphoto.jpg" alt="Nathan" loading="eager">
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero-scroll-indicator">↓</div>
+    </section>
+
+    <!-- STORY SECTION -->
+    <section class="page-section">
+      <div class="container">
+        <div class="story-card glass-strong reveal">
+          <div class="story-quote-mark">"</div>
+          <div class="story-body">
+            <div class="section-label">In Nathan's Words</div>
+            <h2 class="section-title" style="margin-bottom: 24px; font-size: 32px;">My Story</h2>
+            
+            <div class="reveal-stagger">
+              <p>My name is Nathan, I am 10 years old, and I love drawing. Art is more than just a hobby for me, it is something that feels natural, refreshing, and truly a gift. Through drawing, I express my imagination, creativity, and the way I see the world.</p>
+              <p>Recently, I discovered a new and exciting way to create art using advanced technology, drawing on an iPad. This has opened up a whole new world of possibilities for me, allowing me to learn, grow, and explore my talent even further.</p>
+              <p>With the support of my family, we are working towards getting an iPad to help me continue developing my skills. This website is a way to showcase my artwork so far and to invite you to be part of my journey as I grow as a young artist.</p>
+              <p>Every bit of support, encouragement, and contribution means so much to me. It will help me take the next step in improving my art and pursuing something I truly love.</p>
+              <p>Thank you for taking the time to support my dream and be part of my artistic journey.</p>
+            </div>
+          </div>
+        </div>
+        
+        <p class="story-pullquote reveal">
+          "What he creates on that screen now... I don't even have the words. I just know he's meant for something big."
+        </p>
+      </div>
+    </section>
+
+    <!-- EQUIPMENT SECTION -->
+    <section class="page-section">
+      <div class="container">
+        <div class="section-label" style="text-align: center;">The Tools</div>
+        <h2 class="section-title" style="text-align: center;">What Nathan Needs</h2>
+        
+        <div class="equipment-grid reveal-stagger">
+          <div class="glass equipment-card">
+            <div class="eq-image-wrap">
+              <img src="https://media.base44.com/images/public/69f4f5c0c07c477ad592f203/89a24b02c_ipadpro.jpg" alt="iPad Pro">
+            </div>
+            <div class="eq-info">
+              <h3 class="eq-name">iPad Pro 13"</h3>
+              <p class="eq-desc">The ultimate canvas for digital art. 256GB • M4 chip.</p>
+              <span class="eq-price">£1,099</span>
+            </div>
+          </div>
+          
+          <div class="glass equipment-card">
+            <div class="eq-image-wrap">
+              <img src="https://media.base44.com/images/public/69f4f5c0c07c477ad592f203/e8ea0e966_applepencilpro.jpg" alt="Apple Pencil Pro">
+            </div>
+            <div class="eq-info">
+              <h3 class="eq-name">Apple Pencil Pro</h3>
+              <p class="eq-desc">Precision drawing tool. Pixel-perfect control for every stroke.</p>
+              <span class="eq-price">£129</span>
+            </div>
+          </div>
+          
+          <div class="glass equipment-card">
+            <div class="eq-image-wrap">
+              <img src="https://media.base44.com/images/public/69f4f5c0c07c477ad592f203/657ff4747_applekeyboardforipadpro.jpg" alt="Magic Keyboard">
+            </div>
+            <div class="eq-info">
+              <h3 class="eq-name">Magic Keyboard</h3>
+              <p class="eq-desc">For iPad Pro 13-inch. Transform iPad into a full creative studio.</p>
+              <span class="eq-price">£329</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="total-card glass reveal">
+          <h3>Total Equipment Goal</h3>
+          <div class="total-row">
+            <span>iPad Pro 13"</span>
+            <span>£1,099</span>
+          </div>
+          <div class="total-row">
+            <span>Apple Pencil Pro</span>
+            <span>£129</span>
+          </div>
+          <div class="total-row">
+            <span>Magic Keyboard</span>
+            <span>£329</span>
+          </div>
+          <div class="total-final">
+            Target Goal: <span class="total-amount">£1,557</span>
+          </div>
+          <a href="donate.html" class="btn btn-primary btn-full">Help Nathan Reach It</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRESS SECTION -->
+    <section class="page-section progress-section">
+      <div class="container">
+        <div class="progress-card glass-strong reveal">
+          <div class="section-label">Campaign Progress</div>
+          <h2 class="section-title" style="margin-bottom: 24px; font-size: 32px;">Fundraising Status</h2>
+          
+          <div class="progress-stats">
+            <div class="stat">
+              <span class="stat-value" style="color: var(--green);">£0</span>
+              <span class="stat-label">Raised</span>
+            </div>
+            <div class="stat">
+              <span class="stat-of">of £5,000</span>
+              <span class="stat-label">Goal</span>
+            </div>
+          </div>
+          
+          <div class="progress-bar-wrap">
+            <div class="progress-bar-fill" data-target="0%"></div>
+          </div>
+          
+          <p style="color: var(--text-300); font-size: 14px; margin-bottom: 32px;">Every contribution helps Nathan get closer to his dream.</p>
+          <a href="donate.html" class="btn btn-primary">Contribute Now</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Nathan's Art Vision</div>
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="donate.html">Donate</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-copy">© 2026 Nathan Omozuanfo. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Update progress bar on home page based on DB
+    document.addEventListener('DOMContentLoaded', () => {
+      setTimeout(() => {
+        const total = DB.getTotalRaised();
+        const settings = DB.getSettings();
+        const goal = settings.donation_goal || 5000;
+        
+        const raisedEl = document.querySelector('.stat-value');
+        if (raisedEl) raisedEl.textContent = formatCurrency(total);
+        
+        const goalEl = document.querySelector('.stat-of');
+        if (goalEl) goalEl.textContent = 'of ' + formatCurrency(goal);
+        
+        const fill = document.querySelector('.progress-bar-fill');
+        if (fill) fill.dataset.target = Math.min((total / goal) * 100, 100) + '%';
+      }, 100);
+    });
+  </script>
+</body>
+</html>

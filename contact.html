@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Contact - Nathan's Art Vision</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <script src="https://www.youtube.com/iframe_api" defer></script>
+  
+  <script src="js/db.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body class="contact-page">
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Nathan's Art Vision</a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="donate.html" class="nav-link">Donate</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </div>
+      <button id="music-btn" class="btn btn-secondary btn-sm" onclick="toggleMute()" style="border-radius: 50%; width: 40px; height: 40px; padding: 0;">🔊</button>
+      <button id="nav-hamburger" class="btn btn-secondary btn-sm" style="display: none;">☰</button>
+    </div>
+  </nav>
+
+  <div id="nav-drawer">
+    <button id="nav-drawer-close">✕</button>
+    <a href="index.html" class="drawer-link">Home</a>
+    <a href="gallery.html" class="drawer-link">Gallery</a>
+    <a href="donate.html" class="drawer-link">Donate</a>
+    <a href="contact.html" class="drawer-link active">Contact</a>
+  </div>
+
+  <div id="swipe-dots" class="swipe-dots"></div>
+
+  <main class="page-content">
+    <section class="page-section" style="padding-top: 40px;">
+      <div class="container">
+        <div class="section-label" style="text-align: center;">Get In Touch</div>
+        <h1 class="page-title reveal">Contact & FAQ</h1>
+        <p class="page-sub reveal" style="transition-delay: 100ms;">Have questions about the campaign or want to leave an encouraging message for Nathan?</p>
+
+        <div class="contact-layout">
+          <div class="faq-card glass reveal" style="transition-delay: 200ms;">
+            <h3 style="margin-bottom: 24px;">Frequently Asked Questions</h3>
+            
+            <div class="faq-item">
+              <button class="faq-question">
+                How will the funds be used?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                100% of the funds will go directly towards purchasing the iPad Pro 13", Apple Pencil Pro, and Magic Keyboard for Nathan's digital art. Any excess funds will be used for art software subscriptions and traditional art supplies.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                When will my donation appear on the wall?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                Because we use direct bank transfers, we manually verify each donation to ensure the total is accurate. This usually takes less than 24 hours.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                Can I commission an artwork?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                Currently, Nathan is focusing on practicing his skills and building his portfolio. We are not taking commissions at this time, but supporters will receive access to download his existing work.
+              </div>
+            </div>
+            
+            <div class="faq-item">
+              <button class="faq-question">
+                Are there other ways to support?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                Yes! Leaving an encouraging message on the wall below means the world to Nathan. Sharing this website with your friends and family is also incredibly helpful.
+              </div>
+            </div>
+          </div>
+
+          <div class="message-form-card glass-strong reveal" style="transition-delay: 300ms;">
+            <h3 style="margin-bottom: 12px;">Leave a Message</h3>
+            <p style="color: var(--text-300); font-size: 14px; margin-bottom: 24px;">Your encouraging words will be posted on the public message wall.</p>
+            
+            <input type="text" id="msg-name" class="form-input" placeholder="Your Name">
+            <textarea id="msg-content" class="form-input form-textarea" placeholder="Write an encouraging message to Nathan..."></textarea>
+            
+            <button class="btn btn-primary btn-full" onclick="submitMessage()">Post Message</button>
+          </div>
+        </div>
+
+        <div class="message-wall reveal" style="transition-delay: 400ms;">
+          <h2>Message Wall</h2>
+          <div id="message-masonry" class="message-masonry">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Nathan's Art Vision</div>
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="donate.html">Donate</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-copy">© 2026 Nathan Omozuanfo. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>

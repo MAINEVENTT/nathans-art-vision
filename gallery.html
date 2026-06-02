@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Gallery - Nathan's Art Vision</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <script src="https://www.youtube.com/iframe_api" defer></script>
+  
+  <script src="js/db.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+</head>
+<body class="gallery-page">
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Nathan's Art Vision</a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="gallery.html" class="nav-link active">Gallery</a>
+        <a href="donate.html" class="nav-link">Donate</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <button id="music-btn" class="btn btn-secondary btn-sm" onclick="toggleMute()" style="border-radius: 50%; width: 40px; height: 40px; padding: 0;">🔊</button>
+      <button id="nav-hamburger" class="btn btn-secondary btn-sm" style="display: none;">☰</button>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div id="nav-drawer">
+    <button id="nav-drawer-close">✕</button>
+    <a href="index.html" class="drawer-link">Home</a>
+    <a href="gallery.html" class="drawer-link active">Gallery</a>
+    <a href="donate.html" class="drawer-link">Donate</a>
+    <a href="contact.html" class="drawer-link">Contact</a>
+  </div>
+
+  <div id="swipe-dots" class="swipe-dots"></div>
+
+  <main class="page-content">
+    <section class="page-section" style="padding-top: 40px;">
+      <div class="container">
+        <div class="section-label" style="text-align: center;">Portfolio</div>
+        <h1 class="page-title reveal">Nathan's Artwork</h1>
+        <p class="page-sub reveal" style="transition-delay: 100ms;">A collection of my digital and traditional drawings. Click any image to view in full screen.</p>
+        
+        <div id="gallery-grid" class="gallery-grid">
+          <!-- Rendered by JS -->
+        </div>
+
+        <div class="download-notice glass reveal" style="transition-delay: 400ms;">
+          <div style="text-align: left;">
+            <h3 style="margin-bottom: 8px;">High-Resolution Downloads</h3>
+            <p style="margin: 0; font-size: 14px; color: var(--text-300);">Supporters who donate to the campaign get access to download full-resolution versions of all artworks for personal use.</p>
+          </div>
+          <a href="donate.html" class="btn btn-primary" style="flex-shrink: 0;">Unlock Access</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Nathan's Art Vision</div>
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="donate.html">Donate</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-copy">© 2026 Nathan Omozuanfo. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>
